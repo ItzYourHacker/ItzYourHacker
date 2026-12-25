@@ -27,6 +27,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?color_snake=#f5f0ec&color_dots=#1b1a1a,#5c1710,#99200f,#d62a1b,#ff2e1f
+            assets/snake-light.svg?color_snake=#121111&color_dots=#ece7e4,#ffc4be,#ff8f85,#ff5a4a,#ff2e1f
       - name: Commit what changed
         run: |
           git add README.md assets

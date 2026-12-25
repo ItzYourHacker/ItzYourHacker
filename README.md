@@ -63,6 +63,13 @@ I'm a freelance full-stack developer in India and the founder of [CyborG Space](
   </picture>
 </a>
 
+<a href="https://github.com/ItzYourHacker?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg" />
+    <img src="assets/snake.svg" width="100%" alt="A snake eating my GitHub contributions" />
+  </picture>
+</a>
+
 ## Latest from the blog
 
 <!-- posts -->
@@ -77,4 +84,10 @@ I'm a freelance full-stack developer in India and the founder of [CyborG Space](
 
 ## Have something worth building?
 
-Tell me what it should do, in English or Hindi: [hello@manas.page](mailto:hello@manas.page).
+Tell me what it should do, in English or Hindi: [hello@manas.page](mailto:hello@manas.page). You can also join my [Discord community](https://discord.gg/g2C4jQq4en).
+
+<a href="https://discord.com/users/148293714010177536"><img src="https://lanyard.cnrad.dev/api/148293714010177536?theme=dark&bg=070707&borderRadius=16px&idleMessage=Probably%20automating%20something..." alt="My Discord status right now" /></a>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Itzyourhacker&color=ff2e1f&style=for-the-badge&label=Profile+views" alt="Profile views" />
+</p>
